@@ -1,0 +1,92 @@
+body{
+    background-color:#f4f4f4 ;
+    font-family: 'cairo' sans-serif;
+    color: #333;
+    padding: 0;
+    margin: 8px;
+}
+.container{
+    max-width: 800px;
+    background: #fff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(0, 0, 0,0.1);
+}
+.highlight{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #e0f0ff;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+header{
+    text-align: center;
+    margin: 30px;
+    background-color: #eaf6ff;
+}
+.profile-img{
+    width: 120px;
+    height: 150px;
+    border-radius: 50%;
+    border: 1px solid #0077cc;
+}
+h1{
+    margin-top:10px ;
+    font-size: 28px;
+    color: #0077cc;
+}
+.job-title{
+    color: #555;
+    font-size: 18px;
+}
+section{
+    margin-bottom: 25px;
+}
+h2{
+    color: #0077cc;
+    border-bottom: 2px solid #0077cc;
+    padding-bottom: 5px;
+}
+ul{
+    list-style-type: square;
+    padding-left: 20px;
+}
+a{
+    color: #0077cc;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+@media (min-width.600px){
+    .container{
+        padding: 25px;
+        max-width: 600px;
+    }
+    h1{
+        font-size: 26px;
+    }
+    .profile-img{
+        width: 90px;
+        height: 90px;
+    }
+    .job-title{
+        font-size: 18px;
+    }
+    .highlight{
+        font-size: 20px;
+    }
+}
+@media (min-width:900px){
+    .container{
+        max-width: 800px;
+        padding: 30px;
+    }
+    h1{
+        font-size: 28px;
+    }
+    .highlight{
+        font-size: 22px;
+    }
+}
